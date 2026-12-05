@@ -1,0 +1,20 @@
+{
+  "schema_version": "1",
+  "iteration_id": null,
+  "task_ids": [],
+  "result_revision": null,
+  "events": [],
+  "cycle_time_seconds": null,
+  "lead_time_seconds": null,
+  "rework_returns": null,
+  "rework_reasons": [],
+  "verification": [],
+  "post_acceptance_defects": [],
+  "defect_observation_window": null,
+  "ai_usage": {"tokens": null, "cost": null, "currency": null, "agents_spawned": null},
+  "blocked_intervals": [],
+  "blocked_time_seconds": null,
+  "sources": [],
+  "unknown_reasons": {"template": "Populate only from observed events and available telemetry; null is not zero."},
+  "pm_analysis": null
+}

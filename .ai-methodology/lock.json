@@ -1,0 +1,30 @@
+{
+  "files_sha256": {
+    ".agents/skills/dev-workflow/SKILL.md": "7cd69915ea8c7da551e150e182c6c9e6d92090d76db9baeb4d77c37507efe61f",
+    ".agents/skills/pm-workflow/SKILL.md": "2cc064fa9e6f9cf6c007cf60c0c31d0a561bfc59e39c4dd25bf2479e81c16758",
+    ".agents/skills/project-init/SKILL.md": "8cc83bfd20ebdcb8d5432aa2ed41a75bd07ac123c7e886053b2e1710cf12a878",
+    ".ai-methodology/AGENTS.md": "26ac6160aef06d26c679cb2a5c8a9714c1b9a46902b7bdd743732c69fe8103d4",
+    ".ai-methodology/METHODOLOGY.md": "ce36e8db463795fd348ec5b4a0a370764c57c47af5c1a04ceb79e6f59e5151ce",
+    ".ai-methodology/VERSION": "21a71f6eb4facd7d9182e569b7c940e33f8021b5c83ac93796746587100e14ab",
+    ".ai-methodology/docs/CODEX.md": "ff6b68d54211efdd0a9516474e2498d8fbf997ac60586e4cb68b2bad43d64548",
+    ".ai-methodology/docs/DECISIONS.md": "9283ee7e5cb9dd05de709867d1c58c80f9dde57919846b61c42c81762646b22d",
+    ".ai-methodology/docs/GITHUB.md": "ba1a8ac878537f1d9f531e1b3f4204706ecead820d2a66232409e3fde8db65d6",
+    ".ai-methodology/docs/INSTALLATION.md": "b7757d886b386b4a1826c8e425a3a122e2dd26e68b388d73d4a7ca89bb02df25",
+    ".ai-methodology/docs/VALIDATION.md": "4bbfcf5ac0c6ce4857a203c315891d339e89c09c49315b692e1827ba252158ed",
+    ".ai-methodology/templates/AGENT_MESSAGE.md": "86df334a176a1750bfd46c3fc0b33a4314e61099002354847f830103f8380e05",
+    ".ai-methodology/templates/EXECUTION_CONTRACT.md": "16797020f4553856f4fce97af0a03f71154feaf6c4d491c1491fe49f5f1d8d69",
+    ".ai-methodology/templates/HANDOFF.md": "44455afe086efd70a33c41421dfe9c8dd25e29b4479cca390cba159deee53ec7",
+    ".ai-methodology/templates/METRICS_RECORD.json": "03b2d77bf2c14bf421bae892a6e87eaba41af67371db49eb685f37e514fb9d0d",
+    ".ai-methodology/templates/PROJECT_CONFIG.md": "ef9aa84bad6632c5206ef3a8e1e4c286b708b0e6257e4a7e8841f86179865520",
+    ".ai-methodology/templates/github/PULL_REQUEST.md": "79427a67ce02e74e65cd9b978dfee54dd02083d7d668235ebe645392a72df2af",
+    ".codex/agents/code-reviewer.toml": "0342d3edcf1dd282d3456a90bc2beeed0b6a71aeb1ea031de29da1b3d67c4834",
+    ".codex/agents/test-reviewer.toml": "6bad4ac9b0e7dbea761e0507a6834df39aee9b907cba9471a426a059c65c96b8",
+    ".codex/agents/ux-reviewer.toml": "cdd369821ed884176751b74e0b86103dd381ad20539745d113c48104c4017e93"
+  },
+  "managed_agents_sha256": "26ac6160aef06d26c679cb2a5c8a9714c1b9a46902b7bdd743732c69fe8103d4",
+  "package_version": "0.4.1",
+  "requested_ref": "v0.4.1",
+  "schema_version": 1,
+  "source_commit": "4110069d8d5eae70a2d0716fedb2520d3ddbcaf7",
+  "update_policy": "explicit-project-snapshot"
+}
